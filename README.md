@@ -1,5 +1,9 @@
 # sc-novelty-reliability
 
+Code and records of the article:
+
+> Fu Z<sup>#,*</sup>, Pu X<sup>#</sup>, Yu K<sup>#</sup>, Wang J<sup>*</sup>, Wang S<sup>*</sup>. *A reliability contract for zero-shot novel-cell-type scoring across single-cell atlases*. Array 33 (2027) 101521. [doi:10.1016/j.array.2026.101521](https://doi.org/10.1016/j.array.2026.101521)
+
 Version 0.2.0 implements and evaluates a reporting protocol for novel-cell-type scores. Each result retains its atlas and withheld target, donor roles, calibration, acceptance rule, input checks and provenance. The individual scoring and calibration methods are established; the contribution is their joint evaluation and explicit interpretation.
 
 The median of 37 preserved target-specific AUROCs is 0.740, while the pulmonary, hepatic and adult-cardiac primary medians are 0.777, 0.425 and 0.911. Those values describe fixed donor assignments. The complete assignment records show additional variation; the hepatic median across all scored assignments is 0.573. A pooled log-distance correlation of +0.390 attenuates to -0.039 after atlas centering, with mixed within-atlas signs. This is an aggregation effect, not a demonstrated consistent Simpson reversal.
@@ -42,6 +46,6 @@ Raw matrices, independent barcodes and model weights are excluded and retain pro
 
 ## Versioned citation and licensing
 
-Use the [v0.2.0 code and numerical release](https://github.com/PeterPonyu/sc-novelty-reliability/releases/tag/v0.2.0), archived at [Zenodo DOI 10.5281/zenodo.23436000](https://doi.org/10.5281/zenodo.23436000). The numerical ZIP is one unchanged archive, with SHA-256 `c71ff2d5cc93e16560c5a7ec6f3fbcfa4db6326ac12ed25b4f158ced7b0b56b7`. The [historical version DOI](https://doi.org/10.5281/zenodo.22224024) identifies v0.1.1; the [concept DOI](https://doi.org/10.5281/zenodo.22224023) identifies their version lineage. The immutable v0.2.0 tag and release archives retain their original bytes. The separately pinned display patch above reproduces the final figure layout without changing scientific arrays.
+Please cite the article. Use the [v0.2.0 code and numerical release](https://github.com/PeterPonyu/sc-novelty-reliability/releases/tag/v0.2.0), archived at [Zenodo DOI 10.5281/zenodo.23436000](https://doi.org/10.5281/zenodo.23436000). The numerical ZIP is one unchanged archive, with SHA-256 `c71ff2d5cc93e16560c5a7ec6f3fbcfa4db6326ac12ed25b4f158ced7b0b56b7`. The [historical version DOI](https://doi.org/10.5281/zenodo.22224024) identifies v0.1.1; the [concept DOI](https://doi.org/10.5281/zenodo.22224023) identifies their version lineage. The immutable v0.2.0 tag and release archives retain their original bytes. The separately pinned display patch above reproduces the final figure layout without changing scientific arrays.
 
 Original software is MIT licensed. Original derived documentation and examples are CC BY 4.0; source-provider terms remain applicable. `CITATION.cff` identifies software authorship for the current code snapshot.
