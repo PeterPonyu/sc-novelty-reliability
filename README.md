@@ -6,7 +6,7 @@ The median of 37 preserved target-specific AUROCs is 0.740, while the pulmonary,
 
 New pulmonary fits evaluate five matched scores across 120 supported tasks from four donors. At a calibration-selected nominal 80% known-retention threshold, scaled maximum probability retains a median 81.7% of held known cells but accepts 58.4% of targets. Rank-preserving score transformations leave AUROC unchanged while changing fixed-cutoff acceptance and error.
 
-## Reproduce the revision
+## Reproduce the results
 
 Download [the complete v0.2.0 numerical archive](https://github.com/PeterPonyu/sc-novelty-reliability/releases/download/v0.2.0/numerical-reproduction-v0.2.0.zip) and extract it into a new directory. It contains all saved prediction arrays, code, source records and a per-file checksum manifest. In that extracted directory run:
 
@@ -17,7 +17,7 @@ python tools/rank_shift_stress.py
 python tools/make_figures.py
 ```
 
-The [revision directory](revision/) contains the same analysis code and derived records without the prediction arrays. Its README specifies software and raw-input replay requirements. Local path prefixes are redacted in the public provenance records; original and exported hashes are recorded separately. Every numerical CSV and saved prediction array retains its original bytes.
+The [revision directory](revision/) contains the same analysis code and derived records without the prediction arrays. Its README specifies software and raw-input replay requirements. Every numerical CSV and saved prediction array retains its original bytes.
 
 ## Figure readability after v0.2.0
 
@@ -38,10 +38,10 @@ python -m pytest -q
 
 Zero-shot is target-relative: the withheld type is absent from fitted preprocessing, known-label readout training and calibration. It does not establish absence from foundation-model pretraining. Fresh raw-input fits use the pulmonary atlas only. Historical hepatic, cardiac, six frozen-representation configurations and three additional cached contexts remain saved-record analyses. The frozen configurations share one pulmonary split. Cached interface execution is not prospective external validation. Repeated tasks and conditional cell/type resampling do not establish donor-population uncertainty or a coverage/error guarantee. Source annotation vocabularies remain separate.
 
-Raw matrices, independent barcodes and model weights are excluded and retain provider terms. Reviewer correspondence and journal submission files are excluded.
+Raw matrices, independent barcodes and model weights are excluded and retain provider terms.
 
 ## Versioned citation and licensing
 
-Use the [v0.2.0 code and numerical release](https://github.com/PeterPonyu/sc-novelty-reliability/releases/tag/v0.2.0), archived at [Zenodo DOI 10.5281/zenodo.23436000](https://doi.org/10.5281/zenodo.23436000), for the revision analyses. All four deposited file sizes and server MD5 checksums match the verified local files. The numerical ZIP is one unchanged archive, with SHA-256 `c71ff2d5cc93e16560c5a7ec6f3fbcfa4db6326ac12ed25b4f158ced7b0b56b7`. The [historical version DOI](https://doi.org/10.5281/zenodo.22224024) identifies v0.1.1; the [concept DOI](https://doi.org/10.5281/zenodo.22224023) identifies their version lineage. The immutable v0.2.0 tag and release archives retain their original bytes. The separately pinned display patch above reproduces the final figure layout without changing scientific arrays.
+Use the [v0.2.0 code and numerical release](https://github.com/PeterPonyu/sc-novelty-reliability/releases/tag/v0.2.0), archived at [Zenodo DOI 10.5281/zenodo.23436000](https://doi.org/10.5281/zenodo.23436000). The numerical ZIP is one unchanged archive, with SHA-256 `c71ff2d5cc93e16560c5a7ec6f3fbcfa4db6326ac12ed25b4f158ced7b0b56b7`. The [historical version DOI](https://doi.org/10.5281/zenodo.22224024) identifies v0.1.1; the [concept DOI](https://doi.org/10.5281/zenodo.22224023) identifies their version lineage. The immutable v0.2.0 tag and release archives retain their original bytes. The separately pinned display patch above reproduces the final figure layout without changing scientific arrays.
 
 Original software is MIT licensed. Original derived documentation and examples are CC BY 4.0; source-provider terms remain applicable. `CITATION.cff` identifies software authorship for the current code snapshot.
