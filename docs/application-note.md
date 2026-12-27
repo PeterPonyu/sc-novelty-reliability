@@ -1,22 +1,11 @@
-# Application note: reliability as a first-class output
+# Reliability of a transfer score
 
-Single-cell transfer pipelines often expose a score without exposing the conditions that
-make the score interpretable. This package treats those conditions as a small contract:
+A transfer score can be read only with the conditions under which it was made. The package keeps them together:
 
-1. declare the estimand and role of the measurement;
-2. keep donor/group splits fixed and visible;
-3. fit calibration only on the registered calibration partition;
-4. report selective risk at explicit coverage points;
-5. bind source values and release files to hashes.
+1. the quantity that is measured;
+2. the donors of each split;
+3. a calibration fitted on the calibration split only;
+4. selective risk at stated coverage points;
+5. checksums of the source values.
 
-The same interface accepts a classical expression representation or an already computed
-frozen scFM embedding. Before any readout is fitted, the alignment helper checks complete
-label and donor-count maps and the presence of registered split donors. A mismatch is
-returned as NOT_COMPARABLE; no performance number is imputed. The release example carries
-six configurations spanning scGPT, Geneformer, CellPLM, UCE, and scFoundation, with an
-ordered metadata verification flag kept separate from barcode identity.
-
-This is an application and software contribution: it gives analysts a reproducible way
-to decide whether a transfer score is sufficiently specified for a claim and where an
-abstention boundary lies. Compact tables are examples of the data shape, not a
-replacement for an atlas-specific provenance record.
+The interface takes an expression representation or saved embeddings of a frozen foundation model. Before a readout is fitted, the alignment helper checks the label and donor counts and the donors of the split. If they do not match, it returns `NOT_COMPARABLE` and no score. The example tables hold six configurations of scGPT, Geneformer, CellPLM, UCE and scFoundation.

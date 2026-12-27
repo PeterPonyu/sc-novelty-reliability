@@ -1,15 +1,17 @@
 # Changelog
 
-## Version 0.2.0 17 October 2026
+## After 0.2.0
 
-Adds reproducible pulmonary score, known-class calibration, calibration-selected rejection and monotone-shift analyses. Exposes complete saved donor-assignment, specification, representation and cached-context records; supplies paired aggregation intervals and sensitivity analyses. The standalone release archive includes saved prediction arrays. The public export removes local home-directory prefixes while preserving numerical CSVs and array bytes and separately recording provenance changes.
+Clearer labels, colour bars and legends in Figures 4, 7 and 8. The data are unchanged; `revision/figure-readability.patch` brings the plotting scripts of the 0.2.0 archive to this state.
 
-The 37 primary target estimates remain unchanged. The new fits are post-hoc and pulmonary only. No prospective validation, population interval, new foundation-model training or new Zenodo DOI is claimed.
+## 0.2.0 (17 October 2026)
 
-## Version 0.1.2 8 September 2026
+Adds the lung analysis of five scores, known-class calibration, acceptance thresholds and score shifts, the complete records of donor assignments, specifications and representations, and paired intervals for the aggregation analysis. The 37 primary estimates are unchanged.
 
-Provides public metadata field names and ordered metadata-sequence checks for the original reference interface.
+## 0.1.2 (8 September 2026)
 
-## Version 0.1.1 1 September 2026
+Field names of the metadata, and checks of the order of metadata sequences.
 
-Historical reference-interface archive at DOI 10.5281/zenodo.22224024.
+## 0.1.1 (1 September 2026)
+
+First archived version of the Python interface ([doi:10.5281/zenodo.22224024](https://doi.org/10.5281/zenodo.22224024)).
