@@ -6,7 +6,7 @@ Code and records of the article:
 
 The study withholds one cell type at a time from lung, liver and adult-heart atlases and scores its cells as novel. Each result keeps its atlas, the withheld type, the roles of the donors, the calibration and the acceptance rule.
 
-The median AUROC of the 37 withheld types is 0.740. The medians are 0.777 in lung, 0.425 in liver and 0.911 in adult heart. In lung, five scores are compared on 120 tasks from four donors. At a threshold calibrated to retain 80% of known cells, the scaled maximum probability retains a median of 81.7% of the held-out known cells but accepts 58.4% of targets.
+The median AUROC of the 37 withheld types is 0.740. The medians are 0.777 in lung, 0.425 in liver and 0.911 in adult heart. In lung, five scores are compared on 120 tasks from four donors. At a threshold calibrated to retain 80% of known cells, the scaled maximum probability retains a median of 81.7% of the held-out known cells and accepts 58.4% of the targets. The contract reports both numbers beside the AUROC, so that a user sees what a threshold does.
 
 ## Reproduce the results
 
